@@ -1,0 +1,83 @@
+{
+  "users": [
+    {
+      "name": "Admin User",
+      "email": "admin@bank.com",
+      "password": "admin123",
+      "balance": 100000
+    },
+    {
+      "name": "John Doe",
+      "email": "john@example.com",
+      "password": "john123",
+      "balance": 5000
+    }
+  ],
+  "cards": {
+    "john@example.com": [
+      {
+        "cardNumber": "**** **** **** 1234",
+        "cardType": "Visa",
+        "balance": 3000
+      },
+      {
+        "cardNumber": "**** **** **** 5678",
+        "cardType": "Mastercard",
+        "balance": 2000
+      }
+    ]
+  },
+  "loans": {
+    "john@example.com": [
+      {
+        "loanType": "Personal Loan",
+        "amount": 10000,
+        "term": "24 months"
+      },
+      {
+        "loanType": "Car Loan",
+        "amount": 15000,
+        "term": "36 months"
+      }
+    ]
+  },
+  "transactions": {
+    "john@example.com": [
+      {
+        "date": "2026-02-01",
+        "type": "Deposit",
+        "amount": 2000,
+        "description": "Salary",
+        "balance": 5000
+      },
+      {
+        "date": "2026-02-05",
+        "type": "Withdrawal",
+        "amount": 500,
+        "description": "Groceries",
+        "balance": 4500
+      },
+      {
+        "date": "2026-02-08",
+        "type": "Payment",
+        "amount": 300,
+        "description": "Utilities",
+        "balance": 4200
+      }
+    ]
+  },
+  "chat": {
+    "john@example.com": [
+      {
+        "sender": "user",
+        "message": "Hi, I need help with my card.",
+        "time": "2026-02-10T10:00:00Z"
+      },
+      {
+        "sender": "admin",
+        "message": "Hello John, how can I assist you?",
+        "time": "2026-02-10T10:01:00Z"
+      }
+    ]
+  }
+}
